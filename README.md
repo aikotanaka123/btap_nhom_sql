@@ -35,8 +35,7 @@ app/                    mã nguồn GUI Java Swing + JDBC (Maven)
 build_exe.ps1           build lại exe (chỉ cần khi sửa code Java)
 run.exe                 BẤM ĐỂ MỞ APP – một file, chứa sẵn app + Java runtime; mã nguồn ở launcher/run.cs
 demo/                   10 ảnh app + 12 ảnh SSMS (demo, số dòng, Q1–Q11)
-docs/
-  BaoCao.md             nội dung báo cáo, để chép vào mẫu của cô
+
 ```
 
 ## 0. Build lại exe (chỉ cần khi sửa code Java)
