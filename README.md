@@ -120,15 +120,9 @@ Giao diện dùng từ ngữ thông thường cho người dùng phổ thông. K
 
 Nguyên tắc: GUI chỉ dùng `PreparedStatement` (tham số `?`) và `CallableStatement` (`{call …}` + tham số OUT). Các dòng PRINT đọc qua `SQLWarning`. Lỗi `THROW 50xxx` được hiện bằng hộp thoại (`SQLException.getErrorCode()`); các lỗi kết nối thường gặp (sai mật khẩu, chưa có CSDL, chưa bật TCP/IP) được đổi sang câu dễ hiểu. GUI không bao giờ ghép chuỗi SQL từ dữ liệu người dùng.
 
-## 4. Sơ đồ draw.io
 
-Đã có sẵn `ERD_ThuVien.png` và `MoHinhQuanHe_ThuVien.png` (scale 2×, có nhúng sơ đồ nên mở lại được bằng draw.io). Nếu sửa sơ đồ, xuất lại bằng draw.io desktop:
 
-```powershell
-& "<thư mục draw.io>\draw.io.exe" --export --format png --scale 2 --border 20 --embed-diagram --output diagrams\ERD_ThuVien.png diagrams\ERD_ThuVien.drawio
-```
-
-## 5. Bảng mã lỗi
+## 4. Bảng mã lỗi
 
 | Mã | Thủ tục | Ý nghĩa |
 |---|---|---|
