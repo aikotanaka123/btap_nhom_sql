@@ -2,6 +2,9 @@
 
 Môn Cơ sở dữ liệu – D24CQCN01 (INT1313 03) · Nhóm: Bùi Minh Khuê (N24DCAT042), Bùi Duy Khánh (N24DCAT038)
 
+làm cho :-> Phần 2: chọn 1 chương bất kỳ trong tài liệu tham khảo (10, 12, 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 30) đọc hiểu, viết báo cáo và trình bày slides, demo; 1 chương tối đa 2 nhóm thực hiện. Đăng ký tên chương vào cột Chương cùng link phía trên. (chương 10)
+
+
 - **Phần 1:** ERD → mô hình quan hệ → SQL Server → dữ liệu → truy vấn → chuẩn hóa.
 - **Phần 2:** Chương 10 *Introduction to SQL Programming Techniques* (Elmasri & Navathe, 7th ed.), minh họa bằng T-SQL (hàm, thủ tục, cursor, SQL động) và JDBC.
 
